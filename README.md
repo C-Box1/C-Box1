@@ -1,18 +1,20 @@
-# Hi there, I'm Charbel Sahyoun 👋
+Hi there, I'm Charbel Sahyoun 👋
 
-## About Me
 
-I'm a passionate data science student at Lebanese University and a level 2 student at 42 School. I'm on a journey to become an AI engineer, combining my interests in data analysis, machine learning, and software development.
- 
-## 🛠️ Tech Stack
+About Me
 
-- **Languages**: Python, Java, JavaScript
-- **Web Development**: HTML, CSS
-- **Databases**: SQL
-- **Focus Areas**: Data Science, AI, Full-Stack Development
+I'm a Data Science undergraduate at Lebanese University (Class of 2027) with systems programming and algorithmic foundations from 42 Beirut (Common Core through Milestone 2). Currently, I'm conducting research for my Final Year Project on AI-assisted adaptive interaction for target selection in 3D virtual environments, while looking for internship and entry-level opportunities across software development, data science, data engineering, and IT.
 
-## 📬 Get in Touch
+🛠️ Tech Stack
 
-Feel free to reach out! I'm always open to collaborating on projects or discussing AI and tech.
+• Languages: Python, C, SQL, Java, Bash
+• Data Analysis & ML: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, Jupyter Notebook
+• Databases & Testing: PostgreSQL, OpenPyXL, Pytest
+• Systems & Tools: Linux/Unix, Git, GitHub, Makefiles, HTML/CSS
+• Focus Areas: Software Development, Data Analysis & ML, Relational Databases, Systems Programming
 
-**Email**: charbelsahyounwork01@gmail.com
+📬 Get in Touch
+
+Feel free to reach out! I'm always open to internships, entry-level opportunities, or collaborating on software and data projects.
+• Email: charbelsahyounwork01@gmail.com
+• LinkedIn: linkedin.com/in/charbel-sahyoun-a48105365
