@@ -19,4 +19,3 @@ Currently, I'm conducting research for my Final Year Project on **AI-assisted ad
 Feel free to reach out! I'm always open to internships, entry-level opportunities, or collaborating on software and data projects.
 
 - **Email**: charbelsahyounwork01@gmail.com
-- **LinkedIn**: [https://linkedin.com](linkedin.com/in/charbel-sahyoun-a48105365)
